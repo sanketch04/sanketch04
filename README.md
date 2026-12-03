@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Sanket 👋
 
-<!--
-**sanketch04/sanketch04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software developer who enjoys learning new technologies and turning ideas into practical applications.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Passionate about software development
+- 🚀 Always learning and exploring new tools
+- 🤝 Interested in collaborating and growing through real-world experience
+
+## GitHub Stats
+
+![Sanket's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sanketch04&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sanketch04&layout=compact&theme=tokyonight)
+
+## Let's Connect
+
+- GitHub: [@sanketch04](https://github.com/sanketch04)

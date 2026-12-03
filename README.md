@@ -17,4 +17,4 @@ I'm a software developer who enjoys learning new technologies and turning ideas 
 ## Let's Connect
 
 - GitHub: [@sanketch04](https://github.com/sanketch04)
--LinkedIn: [Connect with me] https://www.linkedin.com/in/sanket-chounde-830009359?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
+-LinkedIn: [Connect with me] https://www.linkedin.com/in/sanket-chounde-830009359
